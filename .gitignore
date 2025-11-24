@@ -1,0 +1,17 @@
+# Large files
+*.pbix
+*.xlsx
+*.xlsm
+data/raw/*.xlsx
+
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Environment
+.env
+
+# OS
+.DS_Store
+Thumbs.db
